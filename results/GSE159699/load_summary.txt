@@ -1,0 +1,11 @@
+Dataset: GSE159699 - Lateral temporal cortex
+Genes x samples: 27130 x 30
+AD / Control (ours, samples): 12 / 18
+AD / Control (Shah Table 1): 12 / 18
+Matches Shah: TRUE
+Integer counts: TRUE
+Notes:
+- Controls used: shah
+- Subgroups: AD 12, Old 10, Young 8
+- Duplicated gene symbols: 0
+- Sample names end in A or T after the number; meaning not stated on GEO (see A/T check).

@@ -1,0 +1,9 @@
+Dataset: GSE159699 - Lateral temporal cortex
+Genes x samples: 27130 x 22
+AD / Control (samples): 12 / 10
+Integer counts: TRUE
+Notes:
+- Controls used: older_only
+- Subgroups: AD 12, Old 10
+- Duplicated gene symbols: 0
+- Sample names end in A or T after the number; meaning not stated on GEO (see A/T check).

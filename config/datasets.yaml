@@ -1,0 +1,29 @@
+# Shah et al. (2026) Table 1 numbers, used as the reference in every load check.
+# choice_* fields are decision branches. "shah" = Shah's choice (primary run).
+GSE67333:  {region: "Hippocampus",            ad: 4,  control: 4}
+GSE95587:  {region: "Fusiform gyrus",         ad: 84, control: 33}
+GSE159699: {region: "Lateral temporal cortex", ad: 12, control: 18,
+            choice_controls: "primary"}      # "shah" = all 18 controls; "older_only" = 10 older
+GSE203206: {region: "Occipital lobe",         ad: 39, control: 8,
+            choice_samples: "primary"}   # "shah" = drop L_5017 (46 used); "all" = keep 47
+GSE278723: {region: "Hippocampus CA1-CA4 + entorhinal cortex", ad: 15, control: 13}       # "shah" = donor 14 AD (paper); "geo" = donor 14 NC
+# Validation cohort (not used for DE or meta-analysis)
+GSE125583: {region: "Fusiform gyrus",         ad: 158, control: 42}   # 200 samples not repeated in GSE95587
+
+#Preprocessing and DE (applies to all datasets) 
+de:
+  filter: "shah"        # "shah" = log2-CPM (prior 1) > 1 in >= smallest-group n; "paper_text" = log2(CPM+1) >= 1 as worded in Methods 2.2; "filterByExpr" = edgeR default
+  design: "diagnosis"   # "diagnosis" = ~group (Shah primary); "covariates" = + age + sex (+ RIN, PMI if >= 90% present)
+  deg_p: 0.05           # unadjusted p cut-off for the per-study DEG screen
+  deg_lfc: 0.58         # |log2 fold change| cut-off
+
+#Meta-analysis 
+meta:
+  screen: "shah"         # per-study gene screen: "shah" = p < 0.05 & |log2FC| > 0.58; "none"; "fdr"; "lfc1"; "lfc025" (paper sensitivity analyses)
+  stouffer: "shah_code"  # "shah_code" = majority direction only, equal weights (Shah's code); "paper" = all studies, sqrt(n) weights (paper Methods)
+  min_studies: 3         # genes need >= this many studies for random effects / MetaVolcano (Shah's code)
+
+#Validation (GSE125583; Python scripts in python/)
+validation:
+  signature: "shah37"    # "shah37" = Shah's 37 genes (36 measured in GSE125583); "ours_paper" = our paper-rule consensus genes
+  filter_min_n: 42       # keep genes with log2-CPM (prior 1) > 1 in >= 42 samples (smallest group, Shah's DE filter)

@@ -1,0 +1,23 @@
+"sample_id","group","recorded","y_score","n_y_genes","from_expression","mismatch"
+"21-1A-AD","AD","not recorded",5.36959838223569,5,"male",FALSE
+"20-1T-AD","AD","not recorded",5.34416562153421,5,"male",FALSE
+"23-2A-AD","AD","not recorded",5.30341943766145,5,"male",FALSE
+"22-2T-AD","AD","not recorded",5.59761579543808,5,"male",FALSE
+"26-3A-AD","AD","not recorded",5.21841382813612,5,"male",FALSE
+"24-3T-AD","AD","not recorded",5.06902551645863,5,"male",FALSE
+"27-5A-AD","AD","not recorded",-2.65053005512505,5,"female",FALSE
+"25-5T-AD","AD","not recorded",5.41215022640198,5,"male",FALSE
+"29-6T-AD","AD","not recorded",5.08537360288913,5,"male",FALSE
+"31-7T-AD","AD","not recorded",5.05058476299648,5,"male",FALSE
+"28-8T-AD","AD","not recorded",5.35988314103316,5,"male",FALSE
+"30-9T-AD","AD","not recorded",5.3967805536605,5,"male",FALSE
+"18-10A-Old","Control","not recorded",5.3573426224753,5,"male",FALSE
+"11-10T-Old","Control","not recorded",4.84899134842993,5,"male",FALSE
+"19-11A-Old","Control","not recorded",-2.51535392173869,5,"female",FALSE
+"13-11T-Old","Control","not recorded",5.32356778375276,5,"male",FALSE
+"15-13T-Old","Control","not recorded",5.00299086826467,5,"male",FALSE
+"16-14T-Old","Control","not recorded",5.07743645604526,5,"male",FALSE
+"12-6A-Old","Control","not recorded",5.36241037401467,5,"male",FALSE
+"14-7A-Old","Control","not recorded",5.18129908427257,5,"male",FALSE
+"10-8A-Old","Control","not recorded",5.25633623788625,5,"male",FALSE
+"17-9A-Old","Control","not recorded",5.45816732447572,5,"male",FALSE

@@ -1,0 +1,10 @@
+Dataset: GSE95587 - Fusiform gyrus
+Genes x samples: 39376 x 117
+AD / Control (ours, samples): 84 / 33
+AD / Control (Shah Table 1): 84 / 33
+Matches Shah: TRUE
+Integer counts: TRUE
+Notes:
+- Genes without NCBI symbol: 0
+- Duplicated symbols: 2
+- Unique case IDs: 117

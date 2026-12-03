@@ -1,0 +1,7 @@
+Dataset: GSE203206 - Occipital lobe
+Genes x samples: 24448 x 46
+AD / Control (samples): 38 / 8
+Integer counts: FALSE
+Notes:
+- Samples in count file: 47 | used: 46
+- Non-integer values: 97.5 % of entries (estimated counts); used as-is.

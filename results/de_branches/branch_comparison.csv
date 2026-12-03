@@ -1,0 +1,39 @@
+"setting","label","unit","genes_kept","up","down","rho","jaccard"
+"filter-shah_design-diagnosis","Primary run","GSE67333",16422,326,261,1,1
+"filter-shah_design-diagnosis","Primary run","GSE95587",15904,459,746,1,1
+"filter-shah_design-diagnosis","Primary run","GSE159699",15805,869,316,1,1
+"filter-shah_design-diagnosis","Primary run","GSE203206",20308,753,941,1,1
+"filter-shah_design-diagnosis","Primary run","CA1",13774,2259,1857,1,1
+"filter-shah_design-diagnosis","Primary run","CA2",13826,2047,2163,1,1
+"filter-shah_design-diagnosis","Primary run","CA3",13690,2099,1815,1,1
+"filter-shah_design-diagnosis","Primary run","CA4",13575,1876,1539,1,1
+"filter-shah_design-diagnosis","Primary run","NX",13770,2291,1958,1,1
+"filter-paper_text_design-diagnosis","Filter: paper wording","GSE67333",18938,410,334,1,0.7536
+"filter-paper_text_design-diagnosis","Filter: paper wording","GSE95587",17692,563,888,1,0.8204
+"filter-paper_text_design-diagnosis","Filter: paper wording","GSE159699",17278,1106,432,1,0.7234
+"filter-paper_text_design-diagnosis","Filter: paper wording","GSE203206",23747,854,1170,0.999,0.7987
+"filter-paper_text_design-diagnosis","Filter: paper wording","CA1",14513,2351,1944,1,0.9492
+"filter-paper_text_design-diagnosis","Filter: paper wording","CA2",14573,2117,2266,1,0.9472
+"filter-paper_text_design-diagnosis","Filter: paper wording","CA3",14455,2200,1913,1,0.9422
+"filter-paper_text_design-diagnosis","Filter: paper wording","CA4",14353,2012,1608,1,0.9364
+"filter-paper_text_design-diagnosis","Filter: paper wording","NX",14509,2384,2063,1,0.9458
+"filter-filterByExpr_design-diagnosis","Filter: edgeR filterByExpr","GSE67333",26181,626,463,1,0.4978
+"filter-filterByExpr_design-diagnosis","Filter: edgeR filterByExpr","GSE95587",21465,993,1118,0.9999,0.5052
+"filter-filterByExpr_design-diagnosis","Filter: edgeR filterByExpr","GSE159699",17832,1157,464,1,0.6683
+"filter-filterByExpr_design-diagnosis","Filter: edgeR filterByExpr","GSE203206",22036,809,1050,0.9997,0.8779
+"filter-filterByExpr_design-diagnosis","Filter: edgeR filterByExpr","CA1",14659,2368,1959,1,0.94
+"filter-filterByExpr_design-diagnosis","Filter: edgeR filterByExpr","CA2",14898,2141,2297,0.9999,0.9317
+"filter-filterByExpr_design-diagnosis","Filter: edgeR filterByExpr","CA3",14797,2234,1951,1,0.9247
+"filter-filterByExpr_design-diagnosis","Filter: edgeR filterByExpr","CA4",14646,2036,1630,1,0.92
+"filter-filterByExpr_design-diagnosis","Filter: edgeR filterByExpr","NX",14800,2418,2094,1,0.9289
+"filter-shah_design-covariates","Design: + age, sex, RIN, PMI","GSE67333",16422,457,363,0.9547,0.5277
+"filter-shah_design-covariates","Design: + age, sex, RIN, PMI","GSE95587",15904,361,281,0.9282,0.4132
+"filter-shah_design-covariates","Design: + age, sex, RIN, PMI","GSE159699",15805,869,316,1,1
+"filter-shah_design-covariates","Design: + age, sex, RIN, PMI","GSE203206",20308,259,444,0.9061,0.3309
+"filter-shah_design-covariates","Design: + age, sex, RIN, PMI","CA1",13774,2259,1857,1,1
+"filter-shah_design-covariates","Design: + age, sex, RIN, PMI","CA2",13826,2047,2163,1,1
+"filter-shah_design-covariates","Design: + age, sex, RIN, PMI","CA3",13690,2099,1815,1,1
+"filter-shah_design-covariates","Design: + age, sex, RIN, PMI","CA4",13575,1876,1539,1,1
+"filter-shah_design-covariates","Design: + age, sex, RIN, PMI","NX",13770,2291,1958,1,1
+"filter-shah_design-diagnosis_GSE159699-older_only","GSE159699: older controls only","GSE159699",15774,581,623,0.8404,0.3551
+"filter-shah_design-diagnosis_GSE203206-all","GSE203206: keep all 47 samples","GSE203206",20390,735,904,0.9987,0.9144

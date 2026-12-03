@@ -1,0 +1,8 @@
+Dataset: GSE278723 - Hippocampus CA1-CA4 + entorhinal cortex
+Genes x samples: 19592 x 138
+AD / Control (donors): 14 / 14
+Integer counts: TRUE
+Notes:
+- Samples AD / Control: 70 / 68
+- Samples per region: CA1 26, CA2 28, CA3 28, CA4 28, NX 28 (NX = entorhinal cortex)
+- Diagnosis from GEO sample information; no age, sex or PMI available on GEO.

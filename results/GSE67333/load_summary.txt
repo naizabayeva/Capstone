@@ -1,0 +1,10 @@
+Dataset: GSE67333 - Hippocampus
+Genes x samples: 39376 x 8
+AD / Control (ours, samples): 4 / 4
+AD / Control (Shah Table 1): 4 / 4
+Matches Shah: TRUE
+Integer counts: TRUE
+Notes:
+- Genes without NCBI symbol: 0
+- Duplicated symbols: 2
+- One control is aged '>90' (GEO caps ages); kept as text here.

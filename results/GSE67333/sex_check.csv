@@ -1,0 +1,9 @@
+"sample_id","group","recorded","y_score","n_y_genes","from_expression","mismatch"
+"GSM1644996","AD","female",-4.9708586981347,5,"female",FALSE
+"GSM1644997","AD","female",5.0160266754555,5,"male",TRUE
+"GSM1644998","AD","male",-5.21731772856519,5,"female",TRUE
+"GSM1644999","AD","female",-5.01629850578562,5,"female",FALSE
+"GSM1645000","Control","female",-5.21731772856519,5,"female",FALSE
+"GSM1645001","Control","male",-3.71616198383554,5,"female",TRUE
+"GSM1645002","Control","male",4.88434682933989,5,"male",FALSE
+"GSM1645003","Control","female",4.8140902445397,5,"male",TRUE
