@@ -1,0 +1,5 @@
+GSE125583 validation input -- 2026-12-03
+Samples: 200 (AD 158 / control 42); Shah: 158 / 42 -> match: TRUE
+Genes after filter (with symbol): 16480 of 39376
+Shah 37 measured: 36 -- missing: COL25A1
+Our paper-rule signature measured: 37 of 38

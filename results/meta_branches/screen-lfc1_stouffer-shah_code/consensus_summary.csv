@@ -1,0 +1,10 @@
+"item","value"
+"genes entering (after screen)",2428
+"genes in >= 3 studies",20
+"genes in >= 4 studies",4
+"consensus, code rule",16
+"consensus, paper rule",2
+"Shah 37 found in code-rule set",5
+"Shah 37 found in paper-rule set",2
+"paper-rule genes not in Shah 37",0
+"Shah 37 not tested (< 3 studies)",32

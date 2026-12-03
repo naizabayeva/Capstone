@@ -2,3 +2,9 @@
 .Rhistory
 .RData
 .Ruserdata
+
+# data never goes to GitHub (MSBB rules; GEO data is downloadable)
+data/
+*.rds
+__pycache__/
+.DS_Store

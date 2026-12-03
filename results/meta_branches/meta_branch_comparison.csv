@@ -1,0 +1,12 @@
+"branch","genes_tested","consensus_code","consensus_paper","shah37_code","shah37_paper","jaccard_paper_vs_primary"
+"Primary",330,263,38,37,37,1
+"Screen: FDR",32,26,0,11,0,0
+"Screen: |log2FC| > 0.25",2115,1365,239,37,37,0.159
+"Screen: |log2FC| > 1",20,16,2,5,2,0.053
+"Screen: none",14999,1661,1061,37,22,0.02
+"Stouffer: sqrt(n), all studies",330,263,38,37,37,1
+"DE: filterByExpr",414,316,46,37,34,0.714
+"DE: filter paper wording",390,301,44,37,36,0.822
+"DE: + covariates",166,133,17,31,15,0.375
+"DE: GSE159699 older controls",436,318,54,37,27,0.438
+"DE: GSE203206 all 47",324,258,38,37,37,1
