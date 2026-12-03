@@ -1,0 +1,71 @@
+model,outer_seed,auc
+"Elastic net, fixed (Shah)",42,0.860910186859554
+"Elastic net, fixed (Shah)",1,0.8765822784810127
+"Elastic net, fixed (Shah)",2,0.869198312236287
+"Elastic net, fixed (Shah)",3,0.8817058468957203
+"Elastic net, fixed (Shah)",4,0.8672393007836046
+"Elastic net, fixed (Shah)",5,0.8708559373116336
+"Elastic net, fixed (Shah)",6,0.8681434599156118
+"Elastic net, fixed (Shah)",7,0.8881856540084389
+"Elastic net, fixed (Shah)",8,0.8884870403857745
+"Elastic net, fixed (Shah)",9,0.877335744424352
+"Elastic net, tuned",42,0.8371006630500302
+"Elastic net, tuned",1,0.8789933694996985
+"Elastic net, tuned",2,0.8606088004822183
+"Elastic net, tuned",3,0.8618143459915613
+"Elastic net, tuned",4,0.8618143459915611
+"Elastic net, tuned",5,0.8527727546714888
+"Elastic net, tuned",6,0.8506630500301388
+"Elastic net, tuned",7,0.8719107896323087
+"Elastic net, tuned",8,0.8820072332730561
+"Elastic net, tuned",9,0.8377034358047016
+"Logistic L2 (ridge), tuned",42,0.8318264014466544
+"Logistic L2 (ridge), tuned",1,0.8814044605183846
+"Logistic L2 (ridge), tuned",2,0.8352923447860157
+"Logistic L2 (ridge), tuned",3,0.8560880048221821
+"Logistic L2 (ridge), tuned",4,0.8708559373116336
+"Logistic L2 (ridge), tuned",5,0.8607594936708861
+"Logistic L2 (ridge), tuned",6,0.8414707655213985
+"Logistic L2 (ridge), tuned",7,0.8687462326702834
+"Logistic L2 (ridge), tuned",8,0.8833634719710668
+"Logistic L2 (ridge), tuned",9,0.859704641350211
+"Logistic L1 (lasso), tuned",42,0.814948764315853
+"Logistic L1 (lasso), tuned",1,0.8691983122362869
+"Logistic L1 (lasso), tuned",2,0.8319770946353224
+"Logistic L1 (lasso), tuned",3,0.8624171187462327
+"Logistic L1 (lasso), tuned",4,0.8566907775768535
+"Logistic L1 (lasso), tuned",5,0.8532248342374924
+"Logistic L1 (lasso), tuned",6,0.840867992766727
+"Logistic L1 (lasso), tuned",7,0.8682941531042796
+"Logistic L1 (lasso), tuned",8,0.8699517781796263
+"Logistic L1 (lasso), tuned",9,0.8392103676913805
+"Linear SVM, tuned",42,0.8358951175406872
+"Linear SVM, tuned",1,0.8624171187462326
+"Linear SVM, tuned",2,0.8426763110307414
+"Linear SVM, tuned",3,0.8499095840867993
+"Linear SVM, tuned",4,0.8345388788426763
+"Linear SVM, tuned",5,0.8535262206148283
+"Linear SVM, tuned",6,0.8458408679927667
+"Linear SVM, tuned",7,0.8312236286919832
+"Linear SVM, tuned",8,0.8682941531042797
+"Linear SVM, tuned",9,0.8261000602772754
+"RBF SVM, tuned",42,0.8298673899939724
+"RBF SVM, tuned",1,0.8468957203134418
+"RBF SVM, tuned",2,0.8387582881253768
+"RBF SVM, tuned",3,0.8416214587100663
+"RBF SVM, tuned",4,0.8532248342374924
+"RBF SVM, tuned",5,0.8491561181434599
+"RBF SVM, tuned",6,0.8185654008438819
+"RBF SVM, tuned",7,0.8423749246534057
+"RBF SVM, tuned",8,0.8592525617842074
+"RBF SVM, tuned",9,0.8161543098251959
+"Random forest, tuned",42,0.806509945750452
+"Random forest, tuned",1,0.7820223025919228
+"Random forest, tuned",2,0.7511301989150091
+"Random forest, tuned",3,0.7958107293550332
+"Random forest, tuned",4,0.7663502109704642
+"Random forest, tuned",5,0.7790837854128994
+"Random forest, tuned",6,0.8112567811934901
+"Random forest, tuned",7,0.7642405063291139
+"Random forest, tuned",8,0.8086196503918022
+"Random forest, tuned",9,0.7994273658830621

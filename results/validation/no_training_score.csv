@@ -1,0 +1,2 @@
+score,n_up,n_down,auc,ci_low,ci_high,model_auc
+mean z(up) - mean z(down),16,20,0.7836045810729355,0.7096869911112439,0.8531304824561403,0.860910186859554

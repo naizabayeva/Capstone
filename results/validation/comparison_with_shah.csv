@@ -1,0 +1,3 @@
+mode,auc_ours,auc_shah,diff
+5-fold CV,0.861,0.861,0.0
+LOOCV,0.888,0.888,0.0

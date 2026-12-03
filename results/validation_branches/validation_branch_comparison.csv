@@ -1,0 +1,2 @@
+signature,n_genes,AUC 5-fold CV (seed 42),AUC LOOCV,AUC median of 100 fold seeds,Random-gene null median,Null empirical p,AUC cell-type scores only,AUC no-training score,AUC best other model (nested),"AUC external, GSE95587-trained","AUC external, all-discovery-trained"
+shah37,36,0.860910186859554,0.8881856540084387,0.8755274261603374,0.7974683544303797,0.0249750249750249,0.7496986136226641,0.7836045810729355,0.8595388788426763,0.8523206751054853,0.7588908981314045
